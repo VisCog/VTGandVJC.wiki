@@ -6,12 +6,26 @@ For questions about VJC events, contact ionefine uw.edu
 
 ## Autumn quarter 2019
 
-//### Week 1: * VTJ *: Thurs Sep 26, 3.30 pm in H512.//
-//TBD//
+### Week 1: * VTJ *: Thurs Sep 26, 3.30 pm in H512.
 
-### Week 2: VJC: Thurs Oct 3, 12 pm Guthrie 211.
+### Week 2: VJC: Thurs Oct 3, 12 pm Guthrie 211. 
+
+----
+Single units and sensation: a neuron doctrine for perceptual psychology?
+----
+
+
+Barlow HB.  Perception. 1972;1(4):371-94.
 
 ### Week 3: VJC: Thurs Oct 10, 12 pm Guthrie 211.
+----
+Do We Know What the Early Visual System Does?
+----
+
+Matteo Carandini, Jonathan B. Demb, Valerio Mante, David J. Tolhurst, Yang Dan, Bruno A. Olshausen, Jack L. Gallant and 
+Nicole C. Rust
+
+https://www.jneurosci.org/content/25/46/10577
 
 ### Week 4: * VTJ *: Thurs Oct 17, 3.30 pm in H512.
 
@@ -23,7 +37,7 @@ For questions about VJC events, contact ionefine uw.edu
 
 ### Week 8: VJC: Thurs Nov 14, 12 pm Guthrie 211.
 
-//### Week 9: VJC: Thurs Nov 21, Thurs Sep 26, 3.30 pm in H512.//
+### Week 9:* VTC *: Thurs Nov 21, Thurs Sep 26, 3.30 pm in H512.
 
 ### Week 10: VJC: Thurs Dec 5, 12 pm Guthrie 211.
 

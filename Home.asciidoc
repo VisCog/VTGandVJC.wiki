@@ -18,7 +18,7 @@ Leaders: Tristram Savage & Ione Fine
 
 Barlow 1972: Single units and sensation: A neuron doctrine for perceptual psychology
 
-image::https://github.com/VisCog/VTGandVJC/blob/master/barlow1972.pdf[Barlow 1972]
+https://github.com/VisCog/VTGandVJC/blob/master/barlow1972.pdf
 
 ### Week 3: VJC: Thurs Oct 10, 12 pm Guthrie 211.
 

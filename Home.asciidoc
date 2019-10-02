@@ -16,8 +16,9 @@ Dina Popovkina will kick-off on Sept 26th with a talk on her postdoc NRSA grant 
 
 Leaders: Tristram Savage & Ione Fine
 
-Single units and sensation: a neuron doctrine for perceptual psychology?
-Barlow HB.  Perception. 1972;1(4):371-94.
+Barlow 1972: Single units and sensation: A neuron doctrine for perceptual psychology
+
+image::https://github.com/VisCog/VTGandVJC/blob/master/barlow1972.pdf[Barlow 1972]
 
 ### Week 3: VJC: Thurs Oct 10, 12 pm Guthrie 211.
 

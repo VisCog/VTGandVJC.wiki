@@ -25,21 +25,30 @@ https://github.com/VisCog/VTGandVJC/blob/master/barlow1972.pdf
 Leaders: Tristram Savage & Geoff Boynton
 
 Do We Know What the Early Visual System Does?
-Matteo Carandini, Jonathan B. Demb, Valerio Mante, David J. Tolhurst, Yang Dan, Bruno A. Olshausen, Jack L. Gallant and 
-Nicole C. Rust
+
+Matteo Carandini, Jonathan B. Demb, Valerio Mante, David J. Tolhurst, Yang Dan, Bruno A. Olshausen, Jack L. Gallant and Nicole C. Rust
+
 https://www.jneurosci.org/content/25/46/10577
 
 ### Week 4: * VTJ *: Thurs Oct 17, 3.30 pm in H512.
+
 Daniel Hass from Jim Hurley's lab will present. More details shortly.
 
 ### Week 5: VJC: Thurs Oct 24, 12 pm Guthrie 211.
 
 Leaders: Ramkumar Sabesan, Jiji Kim & Jasmine Awad
-Hurvich, L. M., & Jameson, D. (1957). An opponent-process theory of color vision. Psychological review, 64(6p1), 384.
+An opponent-process theory of color vision. LM Hurvich, D Jameson - Psychological review, 1957
+
+https://github.com/VisCog/VTGandVJC/blob/master/HurvichJameson_PsychReview1957.pdf[here]
 
 ### Week 6: VJC: Thurs Oct 31, 12 pm Guthrie 211.
+
 Leaders: Ramkumar Sabesan, Jiji Kim & Jasmine Awad
-Sabesan R, Schmidt BP, Tuten WS, Roorda A. The elementary representation of spatial and color vision in the human retina. Sci Adv. 2016;2(9):e1600797. Published 2016 Sep 14. doi:10.1126/sciadv.1600797
+
+https://github.com/VisCog/VTGandVJC/blob/master/Sabesan_2019.pdf[Sabesan R, Schmidt BP, Tuten WS, Roorda A. The elementary representation of spatial and color vision in the human retina. Sci Adv. 2016;2(9):e1600797. Published 2016 Sep 14. doi:10.1126/sciadv.1600797]
+
+
+
 
 ### Week 7: VJC: Thurs Nov 7, 12 pm Guthrie 211.
 

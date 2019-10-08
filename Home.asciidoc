@@ -33,26 +33,25 @@ https://www.jneurosci.org/content/25/46/10577
 Daniel Hass from Jim Hurley's lab will present. More details shortly.
 
 ### Week 5: VJC: Thurs Oct 24, 12 pm Guthrie 211.
-Leaders: Fred Rieke & Ezgi Yucel
 
-Hecht, S., Schlaer, S. & Pirenne, M. H. Energy, quanta and vision. J. Opt. Soc. Am. 38, 196–208 (1942) 
+Leaders: Ramkumar Sabesan, Jiji Kim & Jasmine Awad
+Hurvich, L. M., & Jameson, D. (1957). An opponent-process theory of color vision. Psychological review, 64(6p1), 384.
 
 ### Week 6: VJC: Thurs Oct 31, 12 pm Guthrie 211.
-Leaders: Fred Rieke & Ezgi Yucel
-
-PAPER TBD
+Leaders: Ramkumar Sabesan, Jiji Kim & Jasmine Awad
+Sabesan R, Schmidt BP, Tuten WS, Roorda A. The elementary representation of spatial and color vision in the human retina. Sci Adv. 2016;2(9):e1600797. Published 2016 Sep 14. doi:10.1126/sciadv.1600797
 
 ### Week 7: VJC: Thurs Nov 7, 12 pm Guthrie 211.
 
-Leaders: Ramkumar Sabesan,  Jiji Kim  & Jasmine Awad
-
-Hurvich, L. M., & Jameson, D. (1957). An opponent-process theory of color vision. Psychological review, 64(6p1), 384. 
+Leaders: Fred Rieke & Ezgi Yucel
+Hecht, S., Schlaer, S. & Pirenne, M. H. Energy, quanta and vision. J. Opt. Soc. Am. 38, 196–208 (1942)
 
 ### Week 8: VJC: Thurs Nov 14, 12 pm Guthrie 211.
 
-Leaders: Ramkumar Sabesan, Jiji Kim  & Jasmine Awad
+Leaders: Fred Rieke & Ezgi Yucel
 
-Sabesan R, Schmidt BP, Tuten WS, Roorda A. The elementary representation of spatial and color vision in the human retina. Sci Adv. 2016;2(9):e1600797. Published 2016 Sep 14. doi:10.1126/sciadv.1600797
+Paradoxical Rules of Spike Train Decoding Revealed at the Sensitivity Limit of Vision. Smeds et al. Neuron 2019
+https://www-cell-com.offcampus.lib.washington.edu/neuron/fulltext/S0896-6273(19)30689-0?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0896627319306890%3Fshowall%3Dtrue
 
 ### Week 9:* VTC *: Thurs Nov 21, Thurs Sep 26, 3.30 pm in H512.
 

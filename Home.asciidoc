@@ -49,7 +49,7 @@ https://github.com/VisCog/VTGandVJC/blob/master/Sabesan_2019.pdf[Sabesan R, Schm
 ### Week 7: VJC: Thurs Nov 7, 12 pm Guthrie 211.
 
 Leaders: Fred Rieke & Ezgi Yucel
-Hecht, S., Schlaer, S. & Pirenne, M. H. Energy, quanta and vision. J. Opt. Soc. Am. 38, 196–208 (1942)
+https://github.com/VisCog/VTGandVJC/blob/master/Hecht_JOSA1942.pdf[Hecht, S., Schlaer, S. & Pirenne, M. H. Energy, quanta and vision. J. Opt. Soc. Am. 38, 196–208 (1942)]
 
 ### Week 9:* VTC *: Thurs Nov 21, Thurs Sep 26, 3.30 pm in H512. Rebecca Esquenazi will talk about her NRSA
 

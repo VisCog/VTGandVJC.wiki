@@ -12,6 +12,7 @@ Livingstone M1, Hubel D.
 ### Week 2: Jan 15th 12pm Guthrie 211: VTG
 Color and orientation are jointly coded and spatially organized in primate primary visual cortex.
 Garg A, Li P, Rashid MS, Callaway EM.
+https://www.ncbi.nlm.nih.gov/pubmed/31249057
 
 ### Week 3: Jan 22th 12pm Guthrie 211: VTG
 High-Fidelity Coding with Correlated Neurons

@@ -10,7 +10,6 @@ Segregation of form, color, movement, and depth: anatomy, physiology, and percep
 Livingstone M1, Hubel D.
 https://github.com/VisCog/VTGandVJC/blob/master/Livingstone_Hubel.pdf
 
-
 ### Week 2: Jan 15th 12pm Guthrie 211: VTG
 Color and orientation are jointly coded and spatially organized in primate primary visual cortex.
 Garg A, Li P, Rashid MS, Callaway EM.
@@ -41,7 +40,7 @@ https://www.sciencedirect.com/science/article/pii/S0364021382800013
 
 ### Week 10 Mar 11th: NO VTG
 
-===================================================================
+#===================================================================#
 
 ## Autumn quarter 2019
 

@@ -8,6 +8,7 @@ For questions about VJC events, contact ionefine uw.edu
 ### Week 1: Jan 8th 12pm Guthrie 211: VTG: Organization
 Segregation of form, color, movement, and depth: anatomy, physiology, and perception.
 Livingstone M1, Hubel D.
+
 ### Week 2: Jan 15th 12pm Guthrie 211: VTG
 Color and orientation are jointly coded and spatially organized in primate primary visual cortex.
 Garg A, Li P, Rashid MS, Callaway EM.

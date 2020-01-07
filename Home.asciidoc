@@ -40,7 +40,6 @@ https://www.sciencedirect.com/science/article/pii/S0364021382800013
 ### Week 9 Mar 4th: VTG 12pm Guthrie 211: VTG
 A deep learning framework for neuroscience
 Blake A. Richards, Timothy P. Lillicrap, Konrad P. Kording
-
 https://www.nature.com/articles/s41593-019-0520-2 
 
 ### Week 10 Mar 11th: NO VTG

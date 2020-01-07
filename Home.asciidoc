@@ -30,7 +30,6 @@ https://www.ncbi.nlm.nih.gov/pubmed/31464687
 ### Week 6 Feb 12th: Daphne Maurer Edwards lecture. 3.30 pm (NO VTG) 
 Feb 13th 12pm Daphne Maurer Informal lecture Guthrie 315
 
-
 ### Week 7 Feb 19th: CNC Seminar, 3.30pm with Nicole Rust (NO VTG)
 
 ### Week 8 Feb 26th: VTG 12pm Guthrie 211: VTG
@@ -39,7 +38,10 @@ J.A.Feldman, D.H.Ballard
 https://www.sciencedirect.com/science/article/pii/S0364021382800013
 
 ### Week 9 Mar 4th: VTG 12pm Guthrie 211: VTG
-Deep net paper TBD.
+A deep learning framework for neuroscience
+Blake A. Richards, Timothy P. Lillicrap, Konrad P. Kording
+
+https://www.nature.com/articles/s41593-019-0520-2 
 
 ### Week 10 Mar 11th: NO VTG
 

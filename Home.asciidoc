@@ -19,6 +19,7 @@ https://www.ncbi.nlm.nih.gov/pubmed/31249057
 High-Fidelity Coding with Correlated Neurons
 Rava Azeredo da Silveira and Michael J. Berry 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4238954/
+Jasmine Awad
 
 ### Week 4: Jan 29th  3.30pm CNC Seminar with Michael Berry (NO VTG)
 
@@ -26,6 +27,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4238954/
 Population response magnitude variation in inferotemporal cortex predicts image memorability.
 Jaegle A, Mehrpour V, Mohsenzadeh Y,Meyer T, Oliva A, Rust N.
 https://www.ncbi.nlm.nih.gov/pubmed/31464687
+Kelly Chang
 
 ### Week 6 Feb 12th: Daphne Maurer Edwards lecture. 3.30 pm (NO VTG) 
 Feb 13th 12pm Daphne Maurer Informal lecture Guthrie 315
@@ -36,11 +38,13 @@ Feb 13th 12pm Daphne Maurer Informal lecture Guthrie 315
 Connectionist models and their properties
 J.A.Feldman, D.H.Ballard
 https://www.sciencedirect.com/science/article/pii/S0364021382800013
+Tristram Savage
 
 ### Week 9 Mar 4th: VTG 12pm Guthrie 211: VTG
 A deep learning framework for neuroscience
 Blake A. Richards, Timothy P. Lillicrap, Konrad P. Kording
 https://www.nature.com/articles/s41593-019-0520-2 
+Ariel Rokem
 
 ### Week 10 Mar 11th: NO VTG
 
